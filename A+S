@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff9ecf,#ff6fae,#7c3aed);
+min-height:100vh;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:25px;
+margin:20px 0;
+}
+
+input{
+padding:12px;
+border:none;
+border-radius:12px;
+width:220px;
+text-align:center;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+margin-top:10px;
+font-size:16px;
+}
+
+.hidden{
+display:none;
+}
+
+img{
+width:100%;
+max-width:500px;
+border-radius:20px;
+margin-top:15px;
+}
+
+.memory{
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h3>
+اذا جاوبت على هذا السؤال راح تقدر تكمل للنهاية
+</h3>
+
+<p>
+اول هديه سويت لك كان فيه رمز إش كان ؟
+</p>
+
+<input id="answer" placeholder="اكتب الجواب">
+
+<br>
+
+<button onclick="checkAnswer()">
+Open My Gift 🎁
+</button>
+
+</div>
+
+<div id="content" class="hidden">
+
+<div class="card">
+<h2>💌 Message For You</h2>
+
+<p style="line-height:2.2">
+
+تعرف انك امان لي من صغري كنت اشوفك وكان يجيني شعور جميل كانه انا الصغيره تعرف انه ارواحنا بتكون لبعض.
+
+<br><br>
+
+اتذكر عيد ميلادك وانت صغير بكيكتك الكبيره والحين اشوف ذاك الولد الكيوت والشقي كبر وصار افضل زوج وافضل اب.
+
+<br><br>
+
+انا فخوره فيك.
+
+<br><br>
+
+كل عام وانت بخير ❤️🎂
+
+</p>
+</div>
+
+<div class="card">
+
+<h2>📸 ذكرياتنا</h2>
+
+<div class="memory">
+<h3>📸 Our first photo together ❤️</h3>
+<img src="childhood.jpg">
+</div>
+
+<div class="memory">
+<h3>📸 Still my favorite day 🥹</h3>
+<img src="favorite-day.jpg">
+</div>
+
+<div class="memory">
+<h3>📸 Happy Birthday 🎂</h3>
+<img src="birthday.jpg">
+</div>
+
+</div>
+
+<div class="card">
+<h2>❤️</h2>
+
+<p>
+
+Thank you for being the best husband and the best father.
+
+<br><br>
+
+I'm proud of you every single day.
+
+<br><br>
+
+Happy Birthday 🎂
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+function checkAnswer(){
+
+let answer=document.getElementById("answer").value.trim();
+
+if(answer==="27336"){
+document.getElementById("content").classList.remove("hidden");
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+}
+else{
+alert("Wrong Answer ❤️");
+}
+}
+</script>
+
+</body>
+</html>
